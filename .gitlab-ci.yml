@@ -8,6 +8,8 @@ stages:
   - publish
 
 default:
+  tags:
+    - kubernetes
   retry:
     max: 2
     when:
